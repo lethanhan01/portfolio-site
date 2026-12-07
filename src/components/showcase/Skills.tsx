@@ -14,27 +14,34 @@ const Skills: React.FC<SkillsProps> = () => {
             <div className="text-block">
                 <h2>Programming Languages</h2>
                 <ul>
-                    <li>JavaScript, TypeScript, Java, C/C++, Python</li>
+                    <li>
+                        JavaScript, TypeScript, Java, C#, C/C++, Python, SQL
+                    </li>
                 </ul>
                 <br />
                 <h2>Front-end</h2>
                 <ul>
-                    <li>HTML5, CSS3, React.js, Tailwind CSS</li>
+                    <li>
+                        HTML5, CSS3, React.js, Next.js, Angular, Tailwind CSS
+                    </li>
                 </ul>
                 <br />
                 <h2>Back-end</h2>
                 <ul>
-                    <li>Node.js, Express.js, libGDX, Spring Boot (basic)</li>
+                    <li>
+                        Node.js, NestJS, Express.js, Spring Boot, .NET Core,
+                        libGDX
+                    </li>
                 </ul>
                 <br />
-                <h2>Databases</h2>
+                <h2>Databases &amp; ORMs</h2>
                 <ul>
-                    <li>MySQL, MongoDB, PostgreSQL</li>
+                    <li>PostgreSQL, Redis, MySQL, MongoDB, Prisma</li>
                 </ul>
                 <br />
                 <h2>Tools</h2>
                 <ul>
-                    <li>Git, GitHub, LaTeX</li>
+                    <li>Git, GitHub, Docker, LaTeX</li>
                 </ul>
             </div>
             <div className="text-block">

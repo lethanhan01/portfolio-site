@@ -4,6 +4,11 @@ import ghIcon from '../../assets/pictures/contact-gh.png';
 import inIcon from '../../assets/pictures/contact-in.png';
 import twitterIcon from '../../assets/pictures/contact-twitter.png';
 import ResumeDownload from './ResumeDownload';
+import {
+    GITHUB_URL,
+    LINKEDIN_URL,
+    TWITTER_URL,
+} from '../../constants/links';
 
 export interface ContactProps {}
 
@@ -79,20 +84,9 @@ const Contact: React.FC<ContactProps> = () => {
             <div style={styles.header}>
                 <h1>Contact</h1>
                 <div style={styles.socials}>
-                    <SocialBox
-                        icon={ghIcon}
-                        link={'https://github.com/lethanhan01'}
-                    />
-                    <SocialBox
-                        icon={inIcon}
-                        link={
-                            'https://www.linkedin.com/in/thanh-an-le-6024861b9'
-                        }
-                    />
-                    <SocialBox
-                        icon={twitterIcon}
-                        link={'https://x.com/an_lethanh'}
-                    />
+                    <SocialBox icon={ghIcon} link={GITHUB_URL} />
+                    <SocialBox icon={inIcon} link={LINKEDIN_URL} />
+                    <SocialBox icon={twitterIcon} link={TWITTER_URL} />
                 </div>
             </div>
             <div className="text-block">
@@ -107,6 +101,13 @@ const Contact: React.FC<ContactProps> = () => {
                     <a href="mailto:nguyenhuybn253@gmail.com">
                         nguyenhuybn253@gmail.com
                     </a>
+                </p>
+                <p>
+                    <b>Phone:</b>{' '}
+                    <a href="tel:+84865797312">(+84)-865-797-312</a>
+                </p>
+                <p>
+                    <b>Location:</b> Hanoi, Vietnam
                 </p>
                 <div style={styles.form}>
                     <label>

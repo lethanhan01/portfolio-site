@@ -14,13 +14,14 @@ const About: React.FC<AboutProps> = (props) => {
             <br />
             <div className="text-block">
                 <p>
-                    HEDSPI student at HUST (expected 2027) with a strong
-                    foundation in computer science and hands-on experience
-                    building full-stack web applications. Proficient in React,
-                    Tailwind CSS, Node.js/Express, RESTful APIs, and SQL
-                    databases. Seeking a Full-stack or Backend Internship to
-                    apply and further develop practical software engineering
-                    skills.
+                    HEDSPI student at Hanoi University of Science and Technology
+                    (HUST, expected 2027) with a strong foundation in computer
+                    science and practical software engineering internship
+                    experience across full-stack and backend systems. Proficient
+                    in React, Next.js, Angular, Node.js/NestJS, Spring Boot,
+                    .NET Core, RESTful APIs, PostgreSQL, Redis, and Docker.
+                    Always excited to build reliable software and open to new
+                    Software Engineering opportunities and collaborations.
                 </p>
                 <br />
                 <p>
@@ -34,23 +35,23 @@ const About: React.FC<AboutProps> = (props) => {
                 <h3>Education</h3>
                 <br />
                 <p>
-                    Hanoi University of Science and Technology (HUST) 
+                    <b>Hanoi University of Science and Technology (HUST)</b> —
+                    Hanoi, Vietnam
                     <br />
                     (Sept. 2023 – Sept. 2027)
                     <br />
-                    Bachelor of Vietnam-Japan Information Technology Program (HEDSPI)
-                    
+                    Bachelor of Vietnam-Japan Information Technology Program
+                    (HEDSPI)
                     <br />
-                </p>
-                <p>
-                    Bac Ninh Specialized High School
-                    <br />
-                    (Sept. 2020 – May 2023) 
-                    <br />
-                    Specialized in Mathematics
+                    CPA: 3.25/4.0
                 </p>
                 <br />
                 <p>
+                    <b>Bac Ninh Specialized High School</b> — Bac Ninh, Vietnam
+                    <br />
+                    (Sept. 2020 – May 2023)
+                    <br />
+                    Specialized in Mathematics
                 </p>
             </div>
         </div>

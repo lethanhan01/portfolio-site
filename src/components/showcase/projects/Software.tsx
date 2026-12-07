@@ -17,6 +17,135 @@ const SoftwareProjects: React.FC<SoftwareProjectsProps> = () => {
             <ResumeDownload altText="Want the full CV?" />
             <br />
             <div className="text-block">
+                <h2>AI Mock Interview</h2>
+                <p>
+                    <b>Jun. 2026 – Jul. 2026</b>
+                </p>
+                <p>
+                    Links:{' '}
+                    <a
+                        rel="noopener noreferrer"
+                        target="_blank"
+                        href="https://github.com/lethanhan01/interview-coach"
+                    >
+                        GitHub
+                    </a>{' '}
+                    |{' '}
+                    <a
+                        rel="noopener noreferrer"
+                        target="_blank"
+                        href="https://ai-mock-interview-ten-phi.vercel.app"
+                    >
+                        Live Demo
+                    </a>
+                </p>
+                <p>
+                    A full-stack AI interview coaching platform that generates
+                    personalized HR and technical questions tailored to job
+                    descriptions and candidate profiles, delivering surgical
+                    persona-based evaluations on user responses.
+                </p>
+                <ul>
+                    <li>
+                        Interactive practice flow built with <b>Next.js</b>,{' '}
+                        <b>React.js</b>, and <b>Tailwind CSS</b>, supporting
+                        both voice and text responses.
+                    </li>
+                    <li>
+                        Real-time interview session tracking and comprehensive
+                        post-interview analytics with segment-level feedback
+                        highlights.
+                    </li>
+                    <li>
+                        Asynchronous backend pipeline architected with{' '}
+                        <b>NestJS</b>, <b>Prisma</b>, <b>Supabase</b>,{' '}
+                        <b>Redis</b>, and <b>BullMQ</b> for reliable background
+                        job processing.
+                    </li>
+                    <li>
+                        Integrated <b>OpenAI APIs</b> to automate audio
+                        transcription, rubric-based scoring, and actionable
+                        evaluation reports.
+                    </li>
+                    <li>
+                        Structured multi-service codebase backed by architecture
+                        and design documentation covering API contracts and
+                        database schema.
+                    </li>
+                </ul>
+            </div>
+            <div className="text-block">
+                <h2>Gym Management System</h2>
+                <p>
+                    <b>Apr. 2026 – Jul. 2026</b>
+                </p>
+                <p>
+                    Links:{' '}
+                    <a
+                        rel="noopener noreferrer"
+                        target="_blank"
+                        href="https://github.com/lethanhan01/gym-management-system"
+                    >
+                        GitHub
+                    </a>{' '}
+                    |{' '}
+                    <a
+                        rel="noopener noreferrer"
+                        target="_blank"
+                        href="https://gym-management-system-teal-three.vercel.app"
+                    >
+                        Live Demo
+                    </a>
+                </p>
+                <p>
+                    A full-stack gym management platform that streamlines member
+                    subscriptions, trainer schedules, workout plans, equipment
+                    tracking, payment processing, and business analytics.
+                </p>
+                <ul>
+                    <li>
+                        Multi-role workflows spanning 4 user roles: <b>Owner</b>{' '}
+                        (revenue analytics, staff, RBAC, packages), <b>Staff</b>{' '}
+                        (onboarding, renewals, rooms/equipment),{' '}
+                        <b>Trainer / PT</b> (training schedules, workout plans,
+                        progress logs), and <b>Member</b> (plans, sessions,
+                        feedback).
+                    </li>
+                    <li>
+                        Responsive, role-based dashboards built with{' '}
+                        <b>React.js</b>, <b>TypeScript</b>, <b>Tailwind CSS</b>,{' '}
+                        <b>TanStack Query</b>, and <b>Zustand</b> for optimized
+                        client-side state and server-cache synchronization.
+                    </li>
+                    <li>
+                        Secure RESTful APIs designed with <b>NestJS</b>,{' '}
+                        <b>Prisma ORM</b>, and <b>PostgreSQL (Supabase)</b> for
+                        subscriptions, invoicing, check-ins, and reporting.
+                    </li>
+                    <li>
+                        Authentication and security layer integrating <b>JWT</b>
+                        , email <b>OTP</b> verification, password reset flows,
+                        and granular role-based access control (<b>RBAC</b>).
+                    </li>
+                </ul>
+                <p>
+                    Demo accounts (from the project README — demo OTP:{' '}
+                    <code>111111</code>):
+                    <br />
+                    <b>Owner:</b> <code>owner@gym.local</code> /{' '}
+                    <code>Password123!</code>
+                    <br />
+                    <b>Staff:</b> <code>staff.linh@gym.local</code> /{' '}
+                    <code>Password123!</code>
+                    <br />
+                    <b>Trainer:</b> <code>trainer.huong@gym.local</code> /{' '}
+                    <code>Password123!</code>
+                    <br />
+                    <b>Member:</b> <code>gia.bao.mock@gym.local</code> /{' '}
+                    <code>Password123!</code>
+                </p>
+            </div>
+            <div className="text-block">
                 <h2>Citizen Management</h2>
                 <p>
                     <b>Oct. 2025 – Dec. 2025</b>

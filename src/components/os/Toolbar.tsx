@@ -3,7 +3,12 @@ import Colors from '../../constants/colors';
 import { Icon } from '../general';
 import startButton from '../../assets/Frame/start-button.png';
 import startButtonActive from '../../assets/Frame/start-button-active.png';
-import { RESUME_URL } from '../../constants/links';
+import {
+    GITHUB_URL,
+    LINKEDIN_URL,
+    RESUME_URL,
+    TWITTER_URL,
+} from '../../constants/links';
 import startAvatar from '../../assets/profile-pics/start-avatar.png';
 // import { } from '../general';
 // import Home from '../site/Home';
@@ -193,24 +198,22 @@ const Toolbar: React.FC<ToolbarProps> = ({
                                     style={Object.assign(
                                         {},
                                         styles.startMenuItemRight,
-                                        hoveredStartItem === 'right:instagram' &&
+                                        hoveredStartItem === 'right:twitter' &&
                                             styles.startMenuItemHover
                                     )}
                                     onMouseEnter={() =>
-                                        setHoveredStartItem('right:instagram')
+                                        setHoveredStartItem('right:twitter')
                                     }
                                     onMouseLeave={() => setHoveredStartItem(null)}
                                     onMouseDown={() =>
-                                        onOpenExternal(
-                                            'https://www.instagram.com/'
-                                        )
+                                        onOpenExternal(TWITTER_URL)
                                     }
                                 >
                                     <Icon
                                         style={styles.startMenuItemIconSmall}
                                         icon="contactInstagram"
                                     />
-                                    <div style={styles.startMenuItemTitle}>Instagram</div>
+                                    <div style={styles.startMenuItemTitle}>X (Twitter)</div>
                                 </div>
                                 <div
                                     style={Object.assign(
@@ -224,7 +227,7 @@ const Toolbar: React.FC<ToolbarProps> = ({
                                     }
                                     onMouseLeave={() => setHoveredStartItem(null)}
                                     onMouseDown={() =>
-                                        onOpenExternal('https://github.com/')
+                                        onOpenExternal(GITHUB_URL)
                                     }
                                 >
                                     <Icon
@@ -245,9 +248,7 @@ const Toolbar: React.FC<ToolbarProps> = ({
                                     }
                                     onMouseLeave={() => setHoveredStartItem(null)}
                                     onMouseDown={() =>
-                                        onOpenExternal(
-                                            'https://www.linkedin.com/'
-                                        )
+                                        onOpenExternal(LINKEDIN_URL)
                                     }
                                 >
                                     <Icon
