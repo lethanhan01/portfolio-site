@@ -1,6 +1,6 @@
 import React from 'react';
 import printer from '../../assets/resume/printer.gif';
-import Resume from '../../assets/resume/LeThanhAn_CV.pdf';
+import { RESUME_URL } from '../../constants/links';
 
 export interface ResumeDownloadProps {
     altText?: string;
@@ -12,8 +12,8 @@ const ResumeDownload: React.FC<ResumeDownloadProps> = ({ altText }) => {
             <img style={styles.resumePrinter} alt="" src={printer} />
             <div style={styles.resumeContainerText}>
                 <h3>{altText ? altText : 'Looking for my Resume?'}</h3>
-                <a rel="noreferrer" target="_blank" href={Resume}>
-                    <p>Click here to download it!</p>
+                <a rel="noopener noreferrer" target="_blank" href={RESUME_URL}>
+                    <p>Click here to view / download it!</p>
                 </a>
             </div>
         </div>

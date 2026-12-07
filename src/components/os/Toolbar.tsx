@@ -3,7 +3,7 @@ import Colors from '../../constants/colors';
 import { Icon } from '../general';
 import startButton from '../../assets/Frame/start-button.png';
 import startButtonActive from '../../assets/Frame/start-button-active.png';
-import ResumePdf from '../../assets/resume/LeThanhAn_CV.pdf';
+import { RESUME_URL } from '../../constants/links';
 import startAvatar from '../../assets/profile-pics/start-avatar.png';
 // import { } from '../general';
 // import Home from '../site/Home';
@@ -58,7 +58,7 @@ const Toolbar: React.FC<ToolbarProps> = ({
     };
 
     const onOpenResume = () => {
-        window.open(ResumePdf, '_blank', 'noopener,noreferrer');
+        window.open(RESUME_URL, '_blank', 'noopener,noreferrer');
         setStartWindowOpen(false);
     };
 
