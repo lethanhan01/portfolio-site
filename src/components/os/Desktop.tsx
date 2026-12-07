@@ -197,7 +197,7 @@ const Desktop: React.FC<DesktopProps> = (props) => {
     }, [numShutdowns]);
 
     const addWindow = useCallback(
-        (key: string, element: JSX.Element) => {
+        (key: string, element: React.ReactElement<WindowAppProps>) => {
             setWindows((prevState) => ({
                 ...prevState,
                 [key]: {

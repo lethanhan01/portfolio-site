@@ -22,6 +22,7 @@ export interface WindowProps {
     windowBarIcon?: IconName;
     onWidthChange?: (width: number) => void;
     onHeightChange?: (height: number) => void;
+    children?: React.ReactNode;
 }
 
 const Window: React.FC<WindowProps> = (props) => {
@@ -29,10 +30,13 @@ const Window: React.FC<WindowProps> = (props) => {
     const dragRef = useRef<any>(null);
     const contentRef = useRef<any>(null);
 
-    const dragProps = useRef<{
-        dragStartX: any;
-        dragStartY: any;
-    }>();
+    const dragProps = useRef<
+        | {
+              dragStartX: any;
+              dragStartY: any;
+          }
+        | undefined
+    >(undefined);
 
     const resizeRef = useRef<any>(null);
 

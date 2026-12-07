@@ -6,5 +6,5 @@
     }
   ],
   "buildCommand": "pnpm build",
-  "outputDirectory": "build"
+  "outputDirectory": "dist"
 }
